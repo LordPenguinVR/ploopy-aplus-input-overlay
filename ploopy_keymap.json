@@ -1,0 +1,92 @@
+{
+  "default_height": 0,
+  "default_width": 0,
+  "elements": [
+    {
+      "id": "device_frame",
+      "mapping": [40, 30, 1220, 1370],
+      "pos": [0, 0],
+      "type": 1,
+      "z_level": 0
+    },
+    {
+      "id": "top_left",
+      "code": 4,
+      "mapping": [1453, 58, 304, 535],
+      "pos": [67, 71],
+      "type": 3,
+      "z_level": 1
+    },
+    {
+      "id": "top_mid_left",
+      "code": 5,
+      "mapping": [1467, 1170, 276, 293],
+      "pos": [321, 69],
+      "type": 3,
+      "z_level": 1
+    },
+    {
+      "id": "top_mid_right",
+      "code": 0,
+      "mapping": [1467, 1800, 276, 293],
+      "pos": [614, 69],
+      "type": 3,
+      "z_level": 1
+    },
+    {
+      "id": "top_right",
+      "code": 2,
+      "mapping": [1454, 2430, 304, 536],
+      "pos": [841, 70],
+      "type": 3,
+      "z_level": 1
+    },
+    {
+      "id": "mid_left",
+      "code": 1,
+      "mapping": [1449, 3542, 310, 493],
+      "pos": [65, 624],
+      "type": 3,
+      "z_level": 1
+    },
+    {
+      "id": "mid_right",
+      "code": 3,
+      "mapping": [1452, 6116, 310, 493],
+      "pos": [838, 624],
+      "type": 3,
+      "z_level": 1
+    },
+    {
+      "id": "bottom_left",
+      "code": 0,
+      "mapping": [1422, 4569, 364, 365],
+      "pos": [240, 919],
+      "type": 3,
+      "z_level": 1
+    },
+    {
+      "id": "bottom_right",
+      "code": 0,
+      "mapping": [1424, 5343, 364, 365],
+      "pos": [608, 919],
+      "type": 3,
+      "z_level": 1
+    },
+    {
+      "id": "movement_dot",
+      "mapping": [1553, 7142, 108, 107],
+      "mouse_radius": 220,
+      "mouse_type": 0,
+      "pos": [552, 582],
+      "type": 9,
+      "z_level": 2
+    }
+  ],
+  "flags": 8,
+  "overlay_height": 1400,
+  "overlay_width": 1220,
+  "space_h": 0,
+  "space_v": 0,
+  "version": 508
+}
