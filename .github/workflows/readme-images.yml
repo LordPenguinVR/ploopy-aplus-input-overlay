@@ -1,0 +1,29 @@
+name: Publish README images
+on:
+  push:
+    paths:
+      - "images/*.b64"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode images
+        run: |
+          set -euo pipefail
+          base64 -d images/overlay.png.b64 > images/overlay.png
+          base64 -d images/ingame.jpg.b64 > images/ingame.jpg
+          rm -f images/overlay.png.b64 images/ingame.jpg.b64
+      - name: Commit images
+        run: |
+          git config user.name "mimmi"
+          git config user.email "30864954+LordPenguinVR@users.noreply.github.com"
+          git add -A images
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Add README screenshots [skip ci]"
+          git push

@@ -1,5 +1,9 @@
 # Ploopy A+ for OBS Input Overlay
 
+![Ploopy A+ overlay](images/overlay.png)
+
+![Overlay in a game](images/ingame.jpg)
+
 Texture and config for the [Ploopy A+](https://github.com/ploopyco/aplus-trackball) trackball in the [Input Overlay](https://github.com/univrsal/input-overlay) OBS plugin.
 
 Shows the eight buttons and a green dot that follows the trackball. Pressed buttons turn blue and stay in place.
