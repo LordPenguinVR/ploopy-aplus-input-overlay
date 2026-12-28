@@ -2,7 +2,7 @@
 
 ![Ploopy A+ overlay](images/overlay.png)
 
-![Overlay in a game](images/ingame.jpg)
+![Overlay in a game](images/ingame.png)
 
 Texture and config for the [Ploopy A+](https://github.com/ploopyco/aplus-trackball) trackball in the [Input Overlay](https://github.com/univrsal/input-overlay) OBS plugin.
 
